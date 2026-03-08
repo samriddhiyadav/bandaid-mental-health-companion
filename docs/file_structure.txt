@@ -1,0 +1,29 @@
+.
+|____.env
+|____.gitignore
+|____api
+| |____auth.php
+| |____mood.php
+| |____resources.php
+|____assets
+| |____css
+| | |____style.css
+| |____images
+| | |____bg.jpg
+| | |____logo.svg
+| | |____mascot.svg
+| |____js
+| | |____game.js
+| | |____main.js
+|____docs
+| |____BandAId.docx
+| |____file_structure.txt
+| |____schema.sql
+|____includes
+| |____db.php
+|____index.php
+|____pages
+| |____dashboard.php
+| |____game.php
+| |____quiz.php
+|____README.md
